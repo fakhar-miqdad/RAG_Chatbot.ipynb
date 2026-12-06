@@ -1,0 +1,7 @@
+gradio
+sentence-transformers
+transformers
+sentencepiece
+torch
+faiss-cpu
+numpy
